@@ -2,7 +2,17 @@
 
 [[toc]]
 
-## Start Shizuku
+## StStarting with wireless adb in port 37529...
+
+info: starter begin
+info: killing old process...
+info: use apk path from argv
+info: apk path is /data/app/~~l0PIElXGXPFyiiIHmNnyZg==/moe.shizuku.privileged.api-oKAqghGa1lrpDurNw7YdTA==/base.apk
+info: starting server...
+info: shizuku_server pid is 29015
+info: shizuku_starter exit with 0
+
+Waiting for service...art Shizuku
 
 Shizuku supports startup in the following three ways.
 
